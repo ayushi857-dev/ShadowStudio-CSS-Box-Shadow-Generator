@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box Shadow Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Box Shadow Generator</h1>
+    <p class="sub">Tweak the sliders and copy the CSS.</p>
+
+    <div class="layout">
+      <div>
+        <div class="stage" id="stage"><div class="box" id="box">Preview</div></div>
+        <div class="code" style="margin-top:16px" id="css"></div>
+        <button class="btn" id="copy">Copy CSS</button>
+      </div>
+
+      <section class="panel">
+        <div class="presets" id="presets"></div>
+        <div class="row"><label>Horizontal offset <b id="vx">0</b>px</label><input type="range" id="x" min="-50" max="50" value="0" /></div>
+        <div class="row"><label>Vertical offset <b id="vy">12</b>px</label><input type="range" id="y" min="-50" max="50" value="12" /></div>
+        <div class="row"><label>Blur <b id="vb">30</b>px</label><input type="range" id="b" min="0" max="100" value="30" /></div>
+        <div class="row"><label>Spread <b id="vs">-6</b>px</label><input type="range" id="s" min="-30" max="30" value="-6" /></div>
+        <div class="row"><label>Opacity <b id="vo">35</b>%</label><input type="range" id="o" min="0" max="100" value="35" /></div>
+        <div class="row"><label>Colour</label><input type="color" id="c" value="#4f46e5" /></div>
+        <label class="check"><input type="checkbox" id="inset" /> Inset shadow</label>
+        <label class="check"><input type="checkbox" id="dark" /> Dark background</label>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
